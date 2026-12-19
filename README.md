@@ -1,14 +1,14 @@
-# IHIS — Imam Hussein Islamic Society
+# Goldasteh (گلدسته)
 
-The IHIS app for Android: Edmonton prayer times, the Islamic and Persian calendars, community events, and the athan.
+Goldasteh, the Android app of the Imam Hussein Islamic Society (IHIS) in Edmonton: prayer times for Edmonton and other Canadian cities, the Islamic and Persian calendars, community events, and the athan.
 
 ## Download
 
-### [⬇ Download IHIS for Android](https://github.com/mahdif355/IHIS-app/releases/latest/download/IHIS.apk)
+### [⬇ Download Goldasteh for Android](https://github.com/mahdif355/IHIS-app/releases/latest/download/Goldasteh.apk)
 
 Tap that link on your phone, then open the downloaded file to install it.
 
-The link always gives the newest version, so it is safe to share and to keep.
+The link always gives the newest version, so it is safe to share and to keep. The older link ending in `IHIS.apk` still works too.
 
 If Android warns about installing from unknown sources, allow it for this once. Installing over an existing copy keeps all your settings.
 
@@ -22,7 +22,7 @@ Older versions, and what each one changed, are on the [Releases](../../releases)
 
 ## Source code
 
-IHIS is free software under the [GNU General Public License v3](https://www.gnu.org/licenses/gpl-3.0.html).
+Goldasteh is free software under the [GNU General Public License v3](https://www.gnu.org/licenses/gpl-3.0.html).
 
 Anyone who receives the app may also receive its complete source code. To request the source for any released version, open an [issue](../../issues) and it will be provided at no charge.
 
